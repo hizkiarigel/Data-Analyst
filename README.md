@@ -31,10 +31,10 @@ The main objective is to understand how host trust, market concentration, and pr
 
 ## Project Resources
 
-- [Full Presentation (PDF)](AIRBNB.pdf)
-- [Python Analysis & Methodology](INSERT_COLAB_LINK)
-- [Interactive Tableau Dashboard](INSERT_TABLEAU_LINK)
-- [Original Dataset](INSERT_KAGGLE_LINK)
+- [Full Business Presentation (PDF)](AIRBNB.pdf)
+- [Python Analysis & Methodology — Google Colab](https://colab.research.google.com/drive/141IgZopZhZsR89Pu6pDD0_-5dnLdyO_c?usp=sharing)
+- [Interactive Dashboard — Tableau Public](https://public.tableau.com/app/profile/hizkia.rigel.tandapai/viz/FINALAIRBNB_17808548527990/Dashboard)
+- [Original Dataset — Kaggle](https://www.kaggle.com/datasets/lovishbansal123/airbnb-data?select=Airbnb_Data.csv)
 
 ---
 
