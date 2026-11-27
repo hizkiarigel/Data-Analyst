@@ -1,7 +1,7 @@
 
 # Airbnb U.S. Market Analysis (2024)
 
-![Project Cover](images/cover.png)
+![Project Cover](cover.jpg)
 
 ## Project Overview
 
